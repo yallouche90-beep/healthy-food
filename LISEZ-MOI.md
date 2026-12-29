@@ -108,3 +108,7 @@ La politique de confidentialité a été mise à jour en conséquence
 - `robots.txt`, `sitemap.xml` — sitemap mis à jour (08/12/2026).
 - Images `.webp` / `.png` / `.jpg` — reprises de l'ancienne version.
 - `LISEZ-MOI.md` — ce fichier (ne pas mettre en ligne, ou le laisser : il ne gêne pas le site).
+
+## Mise à jour Veganuary (21 décembre 2026)
+Nouvelle section « Veganuary — Janvier vegan » (#veganuary) : menu de janvier, inscription e-mail existante, Pack Complet 15,92 € au lieu de 23,70 €, lien officiel gratuit veganuary2027.fr (Healthy Food n'est pas partenaire officiel).
+Déploiement : téléverser tout le contenu du ZIP sur GitHub Pages comme d'habitude, puis vérifier https://yallouche90-beep.github.io/healthy-food/#veganuary
